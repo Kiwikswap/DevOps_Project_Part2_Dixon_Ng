@@ -30,7 +30,7 @@ async function editTasks (req, res) {
             title: title || tasks[tasksIndex].title,
             subject: subject || tasks[tasksIndex].subject,
             status: status || tasks[tasksIndex].status,
-            deadline: deadline || tasks[yasksIndex].deadline,
+            deadline: deadline || tasks[tasksIndex].deadline,
             description: description || tasks[tasksIndex].description,
         };
 
