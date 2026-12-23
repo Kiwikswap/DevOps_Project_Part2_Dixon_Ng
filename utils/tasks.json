@@ -24,19 +24,11 @@
     "id": "1794840713754273"
   },
   {
-    "title": "API Test update",
-    "subject": "Subject API",
+    "title": "Frontend Test works",
+    "subject": "Science",
     "status": "Complete",
     "deadline": "2026-12-25",
-    "description": "This will be the updated description",
-    "id": "1797840747789435"
-  },
-  {
-    "title": "API Test update",
-    "subject": "Subject API",
-    "status": "Complete",
-    "deadline": "2026-12-25",
-    "description": "This will be the updated description",
-    "id": "1797840785070848"
+    "description": "Updated Description success!",
+    "id": "1798023953958808"
   }
 ]
